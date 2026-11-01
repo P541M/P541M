@@ -23,6 +23,7 @@ I'm a software engineering student at the University of Guelph, based in Toronto
         <a href="https://www.asetta.me">asetta.me ↗</a> &nbsp;·&nbsp;
         <a href="https://github.com/P541M/asetta">Source ↗</a>
       </p>
+      <br />
     </td>
     <td width="50%" valign="top">
       <a href="https://bbd-disperse.vercel.app"><img src="assets/disperse.jpg" alt="Disperse landing page showing a sample delivery crew with driver and carrier pay" width="100%" /></a>
@@ -39,6 +40,7 @@ I'm a software engineering student at the University of Guelph, based in Toronto
       <p>
         <a href="https://bbd-disperse.vercel.app/demo">Try the demo ↗</a>
       </p>
+      <br />
     </td>
   </tr>
   <tr>
@@ -57,6 +59,7 @@ I'm a software engineering student at the University of Guelph, based in Toronto
       <p>
         <a href="https://extractifycode.vercel.app">extractifycode.vercel.app ↗</a>
       </p>
+      <br />
     </td>
     <td width="50%" valign="top">
       <a href="https://frijio.vercel.app"><img src="assets/frijio.jpg" alt="frij.io homepage with cards for fridge management, grocery lists and expense tracking" width="100%" /></a>
@@ -73,6 +76,7 @@ I'm a software engineering student at the University of Guelph, based in Toronto
         <a href="https://frijio.vercel.app">frijio.vercel.app ↗</a> &nbsp;·&nbsp;
         <a href="https://github.com/megdcosta/frijio">Source ↗</a>
       </p>
+      <br />
     </td>
   </tr>
 </table>
