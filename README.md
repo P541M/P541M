@@ -62,19 +62,21 @@ I'm a software engineering student at the University of Guelph, based in Toronto
       <br />
     </td>
     <td width="50%" valign="top">
-      <a href="https://frijio.vercel.app"><img src="assets/frijio.jpg" alt="frij.io homepage with cards for fridge management, grocery lists and expense tracking" width="100%" /></a>
-      <h3>frij.io</h3>
-      <p><em>Hack Canada 2025 · Best AI award · team of four</em></p>
+      <a href="https://chromewebstore.google.com/detail/altera-for-courselink/mhkmaaoiedfemcbpplbnlchmfejkoloe"><img src="assets/altera.jpg" alt="CourseLink homepage split down the middle, the original light design on the left and Altera's dark theme on the right" width="100%" /></a>
+      <h3>Altera</h3>
+      <p><em>Chrome and Firefox extension · 2025, rebuilt in 2026</em></p>
       <p>
-        A shared fridge for housemates. Track groceries, plan one shopping
-        list and split the bill, with receipt scanning and AI recipe ideas.
+        A dark theme for CourseLink, the University of Guelph's course
+        site. It also stops surprise sign-outs and tidies the homepage,
+        while feeling built in.
       </p>
       <p>
-        <code>Next.js</code> <code>TypeScript</code> <code>Firebase</code> <code>Google Vision</code> <code>Perplexity</code>
+        <code>JavaScript</code> <code>CSS</code> <code>HTML</code> <code>Manifest V3</code>
       </p>
       <p>
-        <a href="https://frijio.vercel.app">frijio.vercel.app ↗</a> &nbsp;·&nbsp;
-        <a href="https://github.com/megdcosta/frijio">Source ↗</a>
+        <a href="https://chromewebstore.google.com/detail/altera-for-courselink/mhkmaaoiedfemcbpplbnlchmfejkoloe">Chrome ↗</a> &nbsp;·&nbsp;
+        <a href="https://addons.mozilla.org/firefox/addon/altera-for-courselink/">Firefox ↗</a> &nbsp;·&nbsp;
+        <a href="https://github.com/P541M/altera">Source ↗</a>
       </p>
       <br />
     </td>
@@ -85,22 +87,27 @@ I'm a software engineering student at the University of Guelph, based in Toronto
 
 <table>
   <tr>
-    <td width="25%" valign="top">
+    <td width="20%" valign="top">
+      <a href="https://frijio.vercel.app"><img src="assets/frijio.jpg" alt="frij.io homepage with cards for fridge management, grocery lists and expense tracking" width="100%" /></a>
+      <p><strong><a href="https://frijio.vercel.app">frij.io</a></strong><br />
+      <sub>A shared fridge for housemates. Won Best AI at Hack Canada 2025.</sub></p>
+    </td>
+    <td width="20%" valign="top">
       <a href="https://waffles-or-pancakes.vercel.app"><img src="assets/waffles.jpg" alt="Waffles or Pancakes after a vote: the frog in a scarf holding a waffle, saying Welcome to Team Waffles, with a Certified Waffler sticker" width="100%" /></a>
       <p><strong><a href="https://waffles-or-pancakes.vercel.app">Waffles or Pancakes?!</a></strong><br />
       <sub>A one-question breakfast poll, starring a frog drawn by Emily Chang.</sub></p>
     </td>
-    <td width="25%" valign="top">
+    <td width="20%" valign="top">
       <a href="https://evoria-ochre.vercel.app"><img src="assets/evoria.jpg" alt="Evoria contents page listing five portraits next to a fragrance bottle" width="100%" /></a>
       <p><strong><a href="https://evoria-ochre.vercel.app">Evoria</a></strong><br />
       <sub>Portraits in scent: people close to me, each paired with a fragrance.</sub></p>
     </td>
-    <td width="25%" valign="top">
+    <td width="20%" valign="top">
       <a href="https://boscoboys-distributors.vercel.app"><img src="assets/boscoboys.jpg" alt="BoscoBoys Distributors homepage with a freight truck and the headline Connecting Businesses, Bridging Distances" width="100%" /></a>
       <p><strong><a href="https://boscoboys-distributors.vercel.app">BoscoBoys Distributors</a></strong><br />
       <sub>A revamped company website, built during my 2024 internship.</sub></p>
     </td>
-    <td width="25%" valign="top">
+    <td width="20%" valign="top">
       <a href="https://convoco.vercel.app"><img src="assets/convoco.jpg" alt="Convoco about page with the headline Elevating the Art of Debate" width="100%" /></a>
       <p><strong><a href="https://convoco.vercel.app">Convoco</a></strong><br />
       <sub>Debate practice with AI moderation, built at GenAI Genesis 2025.</sub></p>
