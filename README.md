@@ -1,5 +1,5 @@
 # Hey, I'm Eleazar
-[Portfolio](https://psalm-eleazar.vercel.app/) • [LinkedIn](https://www.linkedin.com/in/pevidena/) • [Email](mailto:videna.psalmeleazar@gmail.com) • [X](https://twitter.com/psalmeleazar)
+[Portfolio](https://psalmeleazar.com/) • [LinkedIn](https://www.linkedin.com/in/pevidena/) • [Email](mailto:videna.psalmeleazar@gmail.com) • [X](https://twitter.com/psalmeleazar)
 
 I'm a software engineering student at the University of Guelph, based in Toronto. My co-op terms have taken me from the factory floor to the bank, building software for manufacturing at ATS Corporation and working on technology research at BMO. As I finish my degree, I'm looking for where I can keep building real solutions for the people who use them.
 
