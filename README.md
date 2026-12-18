@@ -115,4 +115,4 @@ I'm a software engineering student at the University of Guelph, based in Toronto
   </tr>
 </table>
 
-Learn more about me and my work on my [portfolio](https://psalm-eleazar.vercel.app/), or [say hi](mailto:videna.psalmeleazar@gmail.com) if something here sparks an idea.
+Learn more about me and my work on my [portfolio](https://psalmeleazar.com/), or [say hi](mailto:videna.psalmeleazar@gmail.com) if something here sparks an idea.
