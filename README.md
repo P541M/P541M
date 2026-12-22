@@ -8,13 +8,13 @@ I'm a software engineering student at the University of Guelph, based in Toronto
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.asetta.me"><img src="assets/asetta.jpg" alt="Asetta landing page with the headline Always ahead, never behind and a preview of the assessment dashboard" width="100%" /></a>
+      <a href="https://www.asetta.me"><img src="assets/asetta.jpg" alt="Asetta's Overview page for a sample term: an overdue assignment, the week ahead, five courses with grades and targets, and a weekly workload chart" width="100%" /></a>
       <h3>Asetta</h3>
-      <p><em>2025 to now</em></p>
+      <p><em>Open source · 2025 to now</em></p>
       <p>
-        An academic planner for students. Upload a course outline and AI
-        pulls out every deadline and weight, then tracks your grades and
-        reminders.
+        A free planner for students. Upload your course outlines and it
+        tracks every deadline and grade, then works out what you need on
+        the rest.
       </p>
       <p>
         <code>Next.js</code> <code>TypeScript</code> <code>Firebase</code> <code>Gemini</code> <code>Tailwind CSS</code>
