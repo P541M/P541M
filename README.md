@@ -8,7 +8,7 @@ I'm a software engineering student at the University of Guelph, based in Toronto
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.asetta.me"><img src="assets/asetta-landing.jpg" alt="Asetta's landing page with the headline Know what's due. Know what you need. above a preview of the app" width="100%" /></a>
+      <a href="https://asetta.me/"><img src="assets/asetta-landing.jpg" alt="Asetta's landing page with the headline Know what's due. Know what you need. above a preview of the app" width="100%" /></a>
       <h3>Asetta</h3>
       <p><em>Open source · 2025 to now</em></p>
       <p>
@@ -20,7 +20,7 @@ I'm a software engineering student at the University of Guelph, based in Toronto
         <code>Next.js</code> <code>TypeScript</code> <code>Firebase</code> <code>Gemini</code> <code>Tailwind CSS</code>
       </p>
       <p>
-        <a href="https://www.asetta.me">asetta.me ↗</a> &nbsp;·&nbsp;
+        <a href="https://asetta.me/">asetta.me ↗</a> &nbsp;·&nbsp;
         <a href="https://github.com/P541M/asetta">Source ↗</a>
       </p>
       <br />
