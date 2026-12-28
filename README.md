@@ -1,20 +1,19 @@
 # Hey, I'm Eleazar
 [Portfolio](https://psalmeleazar.com/) • [LinkedIn](https://www.linkedin.com/in/pevidena/) • [Email](mailto:videna.psalmeleazar@gmail.com) • [X](https://twitter.com/psalmeleazar)
 
-I'm a software engineering student at the University of Guelph, based in Toronto. My co-op terms have taken me from the factory floor to the bank, building software for manufacturing at ATS Corporation and working on technology research at BMO. As I finish my degree, I'm looking for where I can keep building real solutions for the people who use them.
+I'm a software engineering student at the University of Guelph, based in Toronto. My co-ops have spanned manufacturing at ATS Corporation and finance at BMO, and as I finish my degree, I want to keep building real solutions for the people who use them.
 
 ## Spotlight
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://asetta.me/"><img src="assets/asetta-landing.jpg" alt="Asetta's landing page with the headline Know what's due. Know what you need. above a preview of the app" width="100%" /></a>
+      <a href="https://asetta.me/"><img src="assets/asetta-home.jpg" alt="Asetta's landing page with the headline Know what's due. Know what you need. above a preview of the app" width="100%" /></a>
       <h3>Asetta</h3>
       <p><em>Open source · 2025 to now</em></p>
       <p>
-        A free planner for students. Upload your course outlines and it
-        tracks every deadline and grade, then works out what you need on
-        the rest.
+        A free planner for students: upload a course outline, see what's
+        due, and know what you need on your final.
       </p>
       <p>
         <code>Next.js</code> <code>TypeScript</code> <code>Firebase</code> <code>Gemini</code> <code>Tailwind CSS</code>
@@ -30,9 +29,8 @@ I'm a software engineering student at the University of Guelph, based in Toronto
       <h3>Disperse</h3>
       <p><em>Internship at BoscoBoys Distributors · 2024, refreshed in 2026</em></p>
       <p>
-        Payroll for newspaper delivery crews. Turns two weeks of crew
-        sheets into an accounting spreadsheet and a PDF pay statement
-        for every worker.
+        Payroll for newspaper delivery crews: turns two weeks of crew
+        sheets into a payroll spreadsheet and PDF pay statements.
       </p>
       <p>
         <code>React</code> <code>Express</code> <code>MongoDB</code> <code>Tailwind CSS</code> <code>Vitest</code>
@@ -49,9 +47,8 @@ I'm a software engineering student at the University of Guelph, based in Toronto
       <h3>Extractify</h3>
       <p><em>2025, refreshed in 2026</em></p>
       <p>
-        Turns any repo into one block of code to paste into an AI chat.
-        Built in early 2025, before coding agents could read codebases
-        on their own.
+        Turns any repo into one block of code for AI chats, built before
+        coding agents could read codebases on their own.
       </p>
       <p>
         <code>Next.js</code> <code>TypeScript</code> <code>NextAuth</code> <code>Firestore</code> <code>Tailwind CSS</code>
@@ -66,9 +63,8 @@ I'm a software engineering student at the University of Guelph, based in Toronto
       <h3>Altera</h3>
       <p><em>Chrome and Firefox extension · 2025, rebuilt in 2026</em></p>
       <p>
-        A dark theme for CourseLink, the University of Guelph's course
-        site. It also stops surprise sign-outs and tidies the homepage,
-        while feeling built in.
+        A dark theme for the University of Guelph's CourseLink that also
+        stops surprise sign-outs and tidies the homepage.
       </p>
       <p>
         <code>JavaScript</code> <code>CSS</code> <code>HTML</code> <code>Manifest V3</code>
@@ -90,29 +86,29 @@ I'm a software engineering student at the University of Guelph, based in Toronto
     <td width="20%" valign="top">
       <a href="https://frijio.vercel.app"><img src="assets/frijio.jpg" alt="frij.io homepage with cards for fridge management, grocery lists and expense tracking" width="100%" /></a>
       <p><strong><a href="https://frijio.vercel.app">frij.io</a></strong><br />
-      <sub>A shared fridge for housemates. Won Best AI at Hack Canada 2025.</sub></p>
+      <sub>A shared fridge for housemates. Best AI at Hack Canada 2025.</sub></p>
     </td>
     <td width="20%" valign="top">
       <a href="https://waffles-or-pancakes.vercel.app"><img src="assets/waffles.jpg" alt="Waffles or Pancakes after a vote: the frog in a scarf holding a waffle, saying Welcome to Team Waffles, with a Certified Waffler sticker" width="100%" /></a>
       <p><strong><a href="https://waffles-or-pancakes.vercel.app">Waffles or Pancakes?!</a></strong><br />
-      <sub>A one-question breakfast poll, starring a frog drawn by Emily Chang.</sub></p>
+      <sub>A breakfast poll starring a frog drawn by Emily Chang.</sub></p>
     </td>
     <td width="20%" valign="top">
       <a href="https://evoria-ochre.vercel.app"><img src="assets/evoria.jpg" alt="Evoria contents page listing five portraits next to a fragrance bottle" width="100%" /></a>
       <p><strong><a href="https://evoria-ochre.vercel.app">Evoria</a></strong><br />
-      <sub>Portraits in scent: people close to me, each paired with a fragrance.</sub></p>
+      <sub>People close to me, each paired with a fragrance.</sub></p>
     </td>
     <td width="20%" valign="top">
       <a href="https://boscoboys-distributors.vercel.app"><img src="assets/boscoboys.jpg" alt="BoscoBoys Distributors homepage with a freight truck and the headline Connecting Businesses, Bridging Distances" width="100%" /></a>
       <p><strong><a href="https://boscoboys-distributors.vercel.app">BoscoBoys Distributors</a></strong><br />
-      <sub>A revamped company website, built during my 2024 internship.</sub></p>
+      <sub>A company website revamp from my 2024 internship.</sub></p>
     </td>
     <td width="20%" valign="top">
       <a href="https://convoco.vercel.app"><img src="assets/convoco.jpg" alt="Convoco about page with the headline Elevating the Art of Debate" width="100%" /></a>
       <p><strong><a href="https://convoco.vercel.app">Convoco</a></strong><br />
-      <sub>Debate practice with AI moderation, built at GenAI Genesis 2025.</sub></p>
+      <sub>AI-moderated debate practice from GenAI Genesis 2025.</sub></p>
     </td>
   </tr>
 </table>
 
-Learn more about me and my work on my [portfolio](https://psalmeleazar.com/), or [say hi](mailto:videna.psalmeleazar@gmail.com) if something here sparks an idea.
+Learn more about me on my [portfolio](https://psalmeleazar.com/), or [say hi](mailto:videna.psalmeleazar@gmail.com).
